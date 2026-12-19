@@ -79,11 +79,3 @@ requirements.txt – Dependencies
 ## Author
 
 Mahesh Reddy
-
-
-
-
-
-
-Author
-Mahesh Reddy
