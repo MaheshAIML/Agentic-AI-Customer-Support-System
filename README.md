@@ -3,6 +3,9 @@ Agentic AI Customer Support System
 An AI-powered customer support system built using Agentic AI, Retrieval-Augmented Generation (RAG), LangChain, and Google Gemini to automate customer queries related to refunds, delivery, and product information.
 
 
+
+
+
 Technologies Used
 
 Python
@@ -69,6 +72,10 @@ database.py – Database operations
 knowledge_base/ – PDF knowledge base documents
 
 requirements.txt – Dependencies
+
+
+
+
 
 
 Author
