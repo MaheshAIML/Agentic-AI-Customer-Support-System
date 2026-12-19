@@ -1,10 +1,10 @@
-Agentic AI Customer Support System
+# Agentic AI Customer Support System
 
 An AI-powered customer support system built using Agentic AI, Retrieval-Augmented Generation (RAG), LangChain, and Google Gemini to automate customer queries related to refunds, delivery, and product information.
 
 
 
-Technologies Used
+## Technologies Used
 
 Python
 
@@ -26,7 +26,7 @@ PyPDFLoader
 
 
 
-Features
+## Features
 
 Automated customer query handling using AI agents
 
@@ -46,7 +46,7 @@ Interactive Streamlit user interface
 
 
 
-How to Run
+## How to Run
 
 Clone this repository.
 
@@ -58,7 +58,7 @@ Run the application. streamlit run app.py
 
 
 
-Project Structure
+## Project Structure
 
 app.py – Streamlit frontend
 
@@ -76,7 +76,7 @@ requirements.txt – Dependencies
 
 
 
-Author
+## Author
 
 Mahesh Reddy
 
